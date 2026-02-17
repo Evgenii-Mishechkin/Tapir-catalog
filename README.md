@@ -5,7 +5,7 @@ Nuxt 4 + TypeScript. Адаптивная вёрстка по макету, БЭ
 ## Стек
 
 - **Nuxt 4** + **TypeScript**
-- **SCSS** — переменные в `assets/styles/abstracts/_variables.scss`, миксины в `_mixins.scss`
+- **SCSS** — переменные в `assets/styles/abstracts/_variables.scss`
 - Стили подключаются модульно через `@use` в `assets/styles/main.scss`
 - Именование классов: **БЭМ** (блок__элемент--модификатор)
 
@@ -29,7 +29,7 @@ npm run dev
 - `components/home/` — Hero
 - `components/ui/` — Button (переиспользуемый компонент кнопки)
 - `composables/useProducts.ts` — логика загрузки товаров, пагинация, сохранение состояния
-- `assets/styles/` — main.scss, abstracts (variables, mixins), base (reset, normalize)
+- `assets/styles/` — main.scss, abstracts (variables), base (reset, normalize, container)
 - `types/api.ts` — типы для API товаров
 
 ## API

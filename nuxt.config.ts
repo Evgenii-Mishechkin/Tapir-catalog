@@ -18,7 +18,6 @@ export default defineNuxtConfig({
         scss: {
           additionalData: `
             @use "~/assets/styles/abstracts/_variables.scss" as *;
-            @use "~/assets/styles/abstracts/_mixins.scss" as *;
           `,
         },
       },

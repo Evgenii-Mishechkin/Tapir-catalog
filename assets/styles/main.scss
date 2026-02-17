@@ -1,13 +1,8 @@
-
 @use 'abstracts/variables' as *;
-@use 'abstracts/mixins' as *;
 
-// Базовые стили (дополняем normalize)
 @use 'base/reset';
 @use 'base/container';
 
-// Глобальные стили
 * {
   font-family: $font-family-base;
 }
-

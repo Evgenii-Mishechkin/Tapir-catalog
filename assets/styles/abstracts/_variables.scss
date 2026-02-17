@@ -1,41 +1,20 @@
-// Цвета (палитра макета)
 $color-white: #FFFFFF;
 $color-black: #000000;
 $color-red: #FF0000;
 $color-dark: #6F6F6F;
 $color-grey: #F5F5F5;
 
-// Семантические (на основе палитры)
 $color-text: $color-black;
 $color-text-muted: $color-dark;
 $color-bg: $color-white;
-$color-bg-alt: $color-grey;
-$color-accent: $color-red;
-$color-border: $color-grey;
 
-// Шрифты (макет: Golos Text)
 $font-family-base: 'Golos Text', -apple-system, BlinkMacSystemFont, sans-serif;
-$font-family-heading: $font-family-base;
 
 $font-size-base: 16px;
-$font-size-sm: 14px;
-$font-size-lg: 18px;
-$font-size-h1: 32px;
-$font-size-h2: 24px;
-$font-size-h3: 20px;
 
 $font-weight-normal: 400;
-$font-weight-medium: 500;
-$font-weight-bold: 700;
 
 $line-height-base: 1.5;
-$line-height-tight: 1.25;
 
-// Отступы и сетка
-$spacing-unit: 8px;
 $container-max-width: 1440px;
 $container-padding: 60px;
-$breakpoint-sm: 576px;
-$breakpoint-md: 768px;
-$breakpoint-lg: 992px;
-$breakpoint-xl: 1200px;
